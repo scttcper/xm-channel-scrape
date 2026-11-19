@@ -1,6 +1,6 @@
 channel	streaming	name	category	genre	description
 2	2	SiriusXM Hits 1	Music	Pop	Pop hits, now to next
-3	3	Unwell Music	Music	Pop	override
+3	3	Unwell Music	Music	Pop	Alex Cooper's faves
 4	4	Life with John Mayer	Music	Pop	The ever-changing playlist
 5	5	The Pulse	Music	Pop	Today's pop music
 6	6	PopRocks	Music	Pop	90s & 2000s pop/rock hits
@@ -402,6 +402,9 @@ channel	streaming	name	category	genre	description
 	831	Washington Commanders	Sports	NFL Play-by-Play	Commanders Play-by-Play
 	832	NFL en Español 832	Sports	NFL Play-by-Play	NFL games
 	835	F1 on SiriusXM	Sports	Sports Play-by-Play	Formula 1 racing and analysis
+	836	Outdoor Channel	Sports	Sports	The best outdoor audio content
+	838	Soccer en Español	Sports	Sports Play-by-Play	Soccer games
+	839	FC Bayern Munich	Sports	Sports	FC Bayern Munich matches
 	840	Arizona Diamondbacks	Sports	MLB Play-by-Play	Diamondbacks Play-by-Play
 	841	Athletics	Sports	MLB Play-by-Play	Athletics Play-by-Play
 	842	Atlanta Braves	Sports	MLB Play-by-Play	Braves Play-by-Play
@@ -693,7 +696,7 @@ channel	streaming	name	category	genre	description
 	1163	Heat Just Music	Music	Just Music	Nonstop R&B and hip-hop hits
 	1164	Highway Just Music	Music	Just Music	Today's country hits nonstop
 	1165	Pulse Just Music	Music	Just Music	Today's adult hits nonstop
-	1168	Acoustic Guitar Instmntl	Music	Instrumentals	24/7 acoustic ambience
+	1168	Acoustic Guitar Instrumentals	Music	Instrumentals	24/7 acoustic ambience
 	1171	Piano Instrumentals	Music	Instrumentals	Instrumental piano music
 	1172	Soothe	Music	Instrumentals	Instrumental chill/indie/hip-hop/R&B
 	1173	Strings	Music	Instrumentals	Music for strings
@@ -702,13 +705,13 @@ channel	streaming	name	category	genre	description
 	1176	60s Gold Just Music	Music	Just Music	Nonstop 60s hits
 	1177	70s on 7 Just Music	Music	Just Music	Nonstop 70s hits
 	1180	Classic Rewind Deep Cuts	Music	Deep Cuts	Deep cassette era classic rock
-	1181	Classic Rewnd Just Music	Music	Just Music	Continuous cassette era rock
+	1181	Classic Rewind Just Music	Music	Just Music	Continuous cassette era rock
 	1182	Classic Vinyl Just Music	Music	Just Music	Nonstop vinyl era classic rock
 	1183	Deep Tracks Just Music	Music	Just Music	Nonstop deep classic rock
 	1184	Fly Deep Cuts	Music	Deep Cuts	Deeper FLY hip-hop
 	1185	Hair Nation Deep Cuts	Music	Deep Cuts	Deeper hair band rock tracks
 	1186	Octane Deep Cuts	Music	Deep Cuts	Deep new hard rock
-	1187	Ozzy's Boneyrd Deep Cuts	Music	Deep Cuts	Deeper hard/heavy classic rock
+	1187	Ozzy's Boneyard Deep Cuts	Music	Deep Cuts	Deeper hard/heavy classic rock
 	1189	Prime Country Deep Cuts	Music	Deep Cuts	Deeper 80s/90s country
 	1190	Prime Country Just Music	Music	Just Music	Nonstop 80s/90s country hits
 	1191	Real Jazz Just Music	Music	Just Music	Nonstop classic jazz
@@ -824,4 +827,4 @@ channel	streaming	name	category	genre	description
 	1324	Yacht Rock Just Music	Music	Just Music	Nonstop 70s/80s soft rock
 	1326	INNERRHYTHM Radio	Music	Hip-Hop/R&B	R&B, hip-hop & global grooves
 	1327	Wintering	Music	Holiday	Carol-free cold weather sounds
-	1999	Soccer en Español	Sports	Sports Play-by-Play	Soccer games
+	1328	Higher Sound	Talk & Entertainment	Religion	Music that lifts you higher
