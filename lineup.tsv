@@ -55,7 +55,7 @@ channel	streaming	name	category	genre	description
 55	55	SiriusXM Chill	Music	Dance/Electronic	Downtempo & deep house
 56	56	The Highway	Music	Country	Next generation country music
 57	57	Y2Kountry	Music	Country	2000s country, so far
-58	58	Prime Country	Music	Country	80s/90s country hits
+58	58	Country Christmas	Music	Holiday	Country Christmas music
 59	59	No Shoes Radio	Music	Country	Kenny Chesney's channel
 60	60	Carrie's Country	Music	Country	Carrie Underwood's own channel
 61	61	Willie's Roadhouse	Music	Country	Willie's classic country
@@ -71,12 +71,12 @@ channel	streaming	name	category	genre	description
 71	71	Holiday Traditions	Music	Pop	Traditional holiday music
 72	72	50s Gold	Music	Pop	50s pop, rock & doo-wop hits
 73	73	60s Gold	Music	Pop	60s pop, soul and rock & roll
-74	74	Smokey's Soul Town	Music	Hip-Hop/R&B	Classic R&B hosted by Smokey!
+74	74	Smokey's Holiday Soul Town	Music	Holiday	R&B/Soul Christmas favorites
 75	75	BB King's Bluesville	Music	Jazz/Standards/Classical	Blues, past & present
 76	76	Elvis Radio	Music	Pop	Elvis 24/7 live from Graceland
 77	77	Kirk Franklin's Praise	Music	Christian	Kirk Franklin's gospel channel
 78	78	The Message	Music	Christian	Contemporary Christian
-79	79	Message Worship	Music	Christian	Uplifting worship music
+79	79	Christmas Spirit	Music	Holiday	Christian Christmas music
 80	80	ESPN Radio	Sports	Sports	Sports talk from ESPN
 81	81	ESPN Xtra	Sports	Sports	Get Up!, First Take, & SportsCenter
 82	82	Mad Dog Sports Radio	Sports	Sports	Christopher Russo & more
@@ -283,16 +283,19 @@ channel	streaming	name	category	genre	description
 	185	KWFN San Diego	Sports	Local Sports	San Diego's 97.3 The Fan
 	186	WTEM Washington DC	Sports	Local Sports	D.C.'s The Team 980
 	187	WJFK Washington DC	Sports	Local Sports	D.C.'s 106.7 The Fan
+	292	Smokey's Soul Town	Music	Hip-Hop/R&B	Classic R&B hosted by Smokey!
+	294	Prime Country	Music	Country	80s/90s country hits
+	295	Message Worship	Music	Christian	Uplifting worship music
 	296	40s Junction	Music	Jazz/Standards/Classical	40s pop hits/big bands
 	501	Limited Edition 1	Music	Pop	Home for limited-run channels
-	502	Limited Edition 2	Music	Pop	Home for limited-run channels
+	502	Billboard 2026 #1s	Music	Pop	Billboard's biggest 2026 hits!
 	503	Limited Edition 3	Music	Pop	Home for limited-run channels
 	504	Limited Edition 4	Music	Rock	Home for limited-run channels
 	505	Limited Edition 5	Music	Rock	Home for limited-run channels
 	506	Limited Edition 6	Music	Rock	Home for limited-run channels
 	507	Limited Edition 7	Music	Hip-Hop/R&B	Home for limited-run channels
 	508	Limited Edition 8	Music	Hip-Hop/R&B	Home for limited-run channels
-	509	The Wu-Tang Clan Channel	Music	Hip-Hop/R&B	The Wu legacy
+	509	Limited Edition 9	Music	Hip-Hop/R&B	Home for limited-run channels
 	510	Limited Edition 10	Music	Country	Home for limited-run channels
 	511	Limited Edition 11	Music	Latino	Home for limited-run channels
 	512	Limited Edition 12	Music	Latino	Home for limited-run channels
@@ -303,9 +306,6 @@ channel	streaming	name	category	genre	description
 	556	Hip-Hop Chronicles	Music	Hip-Hop/R&B	Iconic hip-hop
 	558	Country Top 1000	Music	Country	Essential songs from every era
 	560	Billboard Top 500	Music	Pop	Billboard summer hits
-	606	Country Christmas	Music	Holiday	Country Christmas music
-	610	Christmas Spirit	Music	Holiday	Christian Christmas music
-	612	Smokey's Holiday Soul	Music	Holiday	R&B/Soul Christmas favorites
 	614	Jingle Jamz	Music	Holiday	Holiday hip-hop and R&B
 	616	Real Jazz Holiday	Music	Holiday	Classic & new jazz Christmas
 	618	Cool Jazz Christmas	Music	Holiday	Smooth jazzy Christmas
