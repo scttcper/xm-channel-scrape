@@ -12301,6 +12301,44 @@
     "uuid": "a05129e3-a5d2-2b5f-63ce-1986cddbb452"
   },
   {
+    "assetId": "4RyrPRvKEtTXylxNVXzvyu",
+    "deliveryTypes": [
+      "ip",
+      "mobile"
+    ],
+    "availableToPackage": true,
+    "category": "music",
+    "categoryTitle": "Music",
+    "channelNotification": "",
+    "contentId": "9349",
+    "displayName": "Radio Hanukkah",
+    "genre": "Holiday",
+    "genreTitle": "Holiday",
+    "longDescription": "Extensive collection of Hanukkah-themed music, including contemporary, traditional and children's selections as well as daily reflections and prayers related to the holiday.",
+    "mediumDescription": "Extensive collection of Hanukkah music, including contemporary, traditional and children's Hanukkah selections.",
+    "shortDescription": "Hanukkah music",
+    "streamingChannelNumber": 638,
+    "explicitContentIndicator": "No",
+    "vanityURL": "/channels/radio-hanukkah",
+    "packages": [
+      "SXM_SIR_AUD_ALLACCESS",
+      "SXM_SIR_AUD_ALLACCESS_FF",
+      "SXM_SIR_AUD_FF_SXM",
+      "SXM_SIR_AUD_EVT",
+      "SXM_SIR_AUD_FF",
+      "SXM_SIR_AUD_PKG_MM",
+      "SXM_SIR_AUD_BASIC",
+      "SIR_IP_SA",
+      "SIR_IP_SA_ESNTL",
+      "SIR_IP_SHOWCASE",
+      "SXM_S_1"
+    ],
+    "exclusiveContent": false,
+    "xtra_channel": false,
+    "channel_type": "Linear",
+    "uuid": "cb17680a-1ce9-87d5-3bb2-267fdbf798c9"
+  },
+  {
     "assetId": "htYTr2jtIGlbliO0hu7kB",
     "deliveryTypes": [
       "ip",
@@ -12797,7 +12835,10 @@
     "vanityURL": "/channels/siriusxm-limited-edition-9",
     "packages": [
       "SXM_SIR_AUD_ALLACCESS",
+      "SXM_SIR_AUD_ALLACCESS_FF",
+      "SXM_SIR_AUD_FF_SXM",
       "SXM_SIR_AUD_EVT",
+      "SXM_SIR_AUD_FF",
       "SXM_SIR_AUD_PKG_MM",
       "SIR_IP_SA",
       "SIR_IP_SA_ESNTL",

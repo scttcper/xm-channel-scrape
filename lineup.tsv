@@ -269,6 +269,7 @@ channel	streaming	name	category	genre	description
 460	460	The Billy Graham Channel	Talk & Entertainment	Religion	Messages from Billy Graham
 608	608	Jolly Christmas	Music	Holiday	Upbeat feel-good holiday hits
 626	626	Navidad	Music	Holiday	Latin holiday music
+	173	WHSQ New York	Sports	Local Sports	ESPN New York 880
 	174	KNX Los Angeles	Sports	Local Sports	LA sports talk on 97.1 The Fan
 	175	WGR Buffalo	Sports	Local Sports	WGR 550 Buffalo Sports
 	176	WZGC Atlanta	Sports	Local Sports	Atlanta Sports 92.9 The Game
@@ -319,6 +320,7 @@ channel	streaming	name	category	genre	description
 	634	70s/80s Holidays	Music	Holiday	Holiday hits of the 70s & 80s
 	636	Kids Christmas	Music	Holiday	Kid-friendly holiday songs
 	637	Sleep Christmas	Music	Holiday	Relaxing Christmas music
+	638	Radio Hanukkah	Music	Holiday	Hanukkah music
 	640	Noël Incontournable	Music	Holiday	Francophone holiday music
 	702	Disney Jr. Radio	Music	Family	Where the magic begins
 	703	Pandora Now	Music	Pop	Popular on Pandora

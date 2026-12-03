@@ -22026,6 +22026,44 @@
     "uuid": "a05129e3-a5d2-2b5f-63ce-1986cddbb452"
   },
   {
+    "assetId": "4RyrPRvKEtTXylxNVXzvyu",
+    "deliveryTypes": [
+      "ip",
+      "mobile"
+    ],
+    "availableToPackage": true,
+    "category": "music",
+    "categoryTitle": "Music",
+    "channelNotification": "",
+    "contentId": "9349",
+    "displayName": "Radio Hanukkah",
+    "genre": "Holiday",
+    "genreTitle": "Holiday",
+    "longDescription": "Extensive collection of Hanukkah-themed music, including contemporary, traditional and children's selections as well as daily reflections and prayers related to the holiday.",
+    "mediumDescription": "Extensive collection of Hanukkah music, including contemporary, traditional and children's Hanukkah selections.",
+    "shortDescription": "Hanukkah music",
+    "streamingChannelNumber": 638,
+    "explicitContentIndicator": "No",
+    "vanityURL": "/channels/radio-hanukkah",
+    "packages": [
+      "SXM_SIR_AUD_ALLACCESS",
+      "SXM_SIR_AUD_ALLACCESS_FF",
+      "SXM_SIR_AUD_FF_SXM",
+      "SXM_SIR_AUD_EVT",
+      "SXM_SIR_AUD_FF",
+      "SXM_SIR_AUD_PKG_MM",
+      "SXM_SIR_AUD_BASIC",
+      "SIR_IP_SA",
+      "SIR_IP_SA_ESNTL",
+      "SIR_IP_SHOWCASE",
+      "SXM_S_1"
+    ],
+    "exclusiveContent": false,
+    "xtra_channel": false,
+    "channel_type": "Linear",
+    "uuid": "cb17680a-1ce9-87d5-3bb2-267fdbf798c9"
+  },
+  {
     "assetId": "htYTr2jtIGlbliO0hu7kB",
     "deliveryTypes": [
       "ip",
@@ -22904,7 +22942,10 @@
     "vanityURL": "/channels/siriusxm-limited-edition-9",
     "packages": [
       "SXM_SIR_AUD_ALLACCESS",
+      "SXM_SIR_AUD_ALLACCESS_FF",
+      "SXM_SIR_AUD_FF_SXM",
       "SXM_SIR_AUD_EVT",
+      "SXM_SIR_AUD_FF",
       "SXM_SIR_AUD_PKG_MM",
       "SIR_IP_SA",
       "SIR_IP_SA_ESNTL",
@@ -29866,6 +29907,42 @@
     "xtra_channel": false,
     "channel_type": "Linear",
     "uuid": "37023203-b66c-46c0-cf8f-18fef94df820"
+  },
+  {
+    "assetId": "7GdQBBqH6wDv7D87QbB3f9",
+    "deliveryTypes": [
+      "ip",
+      "mobile"
+    ],
+    "availableToPackage": true,
+    "category": "sports",
+    "categoryTitle": "Sports",
+    "channelNotification": "",
+    "contentId": "9732",
+    "displayName": "WHSQ New York",
+    "genre": "localsports",
+    "genreTitle": "Local Sports",
+    "longDescription": "It all goes down in the greatest sports city in the world. Seated at the intersection of life and sports, ESPN New York is the home of the Knicks, Rangers, NBA Finals and the World Series.",
+    "mediumDescription": "Your city, your teams, your new ESPN.",
+    "shortDescription": "ESPN New York 880",
+    "streamingChannelNumber": 173,
+    "explicitContentIndicator": "No",
+    "vanityURL": "/channels/whsq-new-york",
+    "packages": [
+      "SXM_SIR_AUD_ALLACCESS",
+      "SXM_SIR_AUD_ALLACCESS_FF",
+      "SXM_SIR_AUD_FF_SXM",
+      "SXM_SIR_AUD_EVT",
+      "SXM_SIR_AUD_FF",
+      "SXM_SIR_AUD_PKG_NS",
+      "SIR_IP_SA",
+      "SIR_IP_SA_ESNTL",
+      "SXM_S_1"
+    ],
+    "exclusiveContent": false,
+    "xtra_channel": false,
+    "channel_type": "Linear",
+    "uuid": "eecd2c1b-006a-66a5-4853-a44ec77192d1"
   },
   {
     "assetId": "6lVt5mb9VTxzAxWX40YReu",
